@@ -3,7 +3,7 @@
 ポケモン部それはポケモンを愛する愛と夢と魔法のカオス...
 いやその説明は何か違...以下省略
 
-![](https://twitter.com/catchotv/header_photo)
+![](https://pbs.twimg.com/profile_banners/940127098064191488/1568050206/1500x500)
 
 ※Markdown形式で書きます
 
