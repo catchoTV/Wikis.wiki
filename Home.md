@@ -5,6 +5,8 @@
 
 ![](https://pbs.twimg.com/profile_banners/940127098064191488/1568050206/1500x500)
 
+[ポケカ タッグオールスターズ](https://www.amazon.co.jp/%E3%83%9D%E3%82%B1%E3%83%A2%E3%83%B3%E3%82%AB%E3%83%BC%E3%83%89%E3%82%B2%E3%83%BC%E3%83%A0-%E3%83%A0%E3%83%BC%E3%83%B3-%E3%83%8F%E3%82%A4%E3%82%AF%E3%83%A9%E3%82%B9%E3%83%91%E3%83%83%E3%82%AF-TEAM-%E3%82%BF%E3%83%83%E3%82%B0%E3%82%AA%E3%83%BC%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA/dp/B07SQWM1QH/ref=as_li_ss_il?__mk_ja_JP=%E3%82%AB%E3%82%BF%E3%82%AB%E3%83%8A&keywords=%E3%83%9D%E3%82%B1%E3%82%AB+%E3%82%BF%E3%83%83%E3%82%B0%E3%82%AA%E3%83%BC%E3%83%AB%E3%82%B9%E3%82%BF%E3%83%BC%E3%82%BA&qid=1568858286&sr=8-1&linkCode=li2&tag=choyajuu4s-22&linkId=93882563944e9efac1a6fb97d44ee99b&language=ja_JP)
+
 ※Markdown形式で書きます
 
 #Githubのwikiを使ってみよう！
