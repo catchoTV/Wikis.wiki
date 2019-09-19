@@ -8,10 +8,16 @@
 ![](https://pbs.twimg.com/profile_banners/940127098064191488/1568050206/1500x500)
 
 
+***
+
+
 #ポケカ
 
 [ポケカ タッグオールスターズ](https://amzn.to/30vsdC5)
 ![](https://images-na.ssl-images-amazon.com/images/I/51l1HJTqrxL._AC_.jpg)
+
+
+***
 
 
 #掲載中の最近のポケモン関連記事
@@ -39,6 +45,10 @@ https://ameblo.jp/catchogamers/entry-12477099767.html
 -ミュウツーの逆襲Evolution 感動の名作リメイク
 
 https://ameblo.jp/catchogamers/entry-12485393739.html
+
+
+***
+
 
 
 #Githubのwikiを使ってみよう！
