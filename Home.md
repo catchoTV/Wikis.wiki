@@ -6,7 +6,7 @@
 ![](https://pbs.twimg.com/profile_banners/940127098064191488/1568050206/1500x500)
 
 [ポケカ タッグオールスターズ](https://amzn.to/30vsdC5)
-![](https://images-na.ssl-images-amazon.com/images/I/71EEMYcgfiL._AC_SL1185_.jpg)
+![](https://images-na.ssl-images-amazon.com/images/I/51l1HJTqrxL._AC_.jpg)
 
 ※Markdown形式で書きます
 
