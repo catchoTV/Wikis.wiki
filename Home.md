@@ -3,16 +3,16 @@
 ポケモン部それはポケモンを愛する愛と夢と魔法のカオス...
 いやその説明は何か違...以下省略
 
+※Markdown形式で書きます
+
 ![](https://pbs.twimg.com/profile_banners/940127098064191488/1568050206/1500x500)
+
+
+#ポケカ
 
 [ポケカ タッグオールスターズ](https://amzn.to/30vsdC5)
 ![](https://images-na.ssl-images-amazon.com/images/I/51l1HJTqrxL._AC_.jpg)
 
-※Markdown形式で書きます
-
-#Githubのwikiを使ってみよう！
-
-https://qiita.com/developer-kikikaikai/items/cf7394a6ebaedca63c2b
 
 #掲載中の最近のポケモン関連記事
 
@@ -40,3 +40,7 @@ https://ameblo.jp/catchogamers/entry-12477099767.html
 
 https://ameblo.jp/catchogamers/entry-12485393739.html
 
+
+#Githubのwikiを使ってみよう！
+
+https://qiita.com/developer-kikikaikai/items/cf7394a6ebaedca63c2b
