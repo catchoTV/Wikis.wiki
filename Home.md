@@ -3,6 +3,8 @@
 ポケモン部それはポケモンを愛する愛と夢と魔法のカオス...
 いやその説明は何か違...以下省略
 
+![](https://www.instagram.com/p/B1f2TlClzGp/)
+
 ※Markdown形式で書きます
 
 #Githubのwikiを使ってみよう！
